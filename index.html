@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <script>
+      try {
+        window.addEventListener('error', function(e) {
+          if (e && (String(e.filename).includes('chrome-extension://') || String(e.message).includes('Cannot set property fetch'))) {
+            e.preventDefault();
+            e.stopPropagation();
+          }
+        }, true);
+        window.addEventListener('unhandledrejection', function(e) {
+          if (e && (String(e.reason).includes('chrome-extension://') || String(e.reason).includes('Cannot set property fetch'))) {
+            e.preventDefault();
+            e.stopPropagation();
+          }
+        }, true);
+        var _f = window.fetch;
+        Object.defineProperty(window, 'fetch', {
+          get: function() { return _f; },
+          set: function(v) { if (typeof v === 'function') { _f = v; } },
+          configurable: true,
+          enumerable: true
+        });
+      } catch (err) {}
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guiaponto Brasil — Busca de Negócios e Vitrine Digital</title>
+    <meta name="description" content="Encontre negócios na sua cidade ou em todo o Brasil. Cadastre sua empresa grátis, apareça nas buscas do Google e receba clientes no WhatsApp de norte a sul." />
+    <meta name="keywords" content="Guiaponto Brasil, diretório nacional de empresas, guia comercial brasil, empresas cadastradas, SEO local, vitrine digital, cadastro grátis empresa, mercado pago assinatura" />
+    <meta name="author" content="Guiaponto Brasil" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="theme-color" content="#FE3A18" />
+
+    <!-- National SEO & Regional Geolocation (Brasil) -->
+    <meta name="geo.region" content="BR" />
+    <meta name="geo.placename" content="Brasil" />
+    <meta name="geo.position" content="-15.7885;-47.8929" />
+    <meta name="ICBM" content="-15.7885, -47.8929" />
+
+    <link rel="canonical" href="https://www.guiaponto.com.br/" />
+
+    <!-- Resource Hints, Critical Font Preloading & LCP Image Performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="preload"
+      as="style"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      media="print"
+      onload="this.media='all'"
+    />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      />
+    </noscript>
+    <link rel="preconnect" href="https://www.guiaponto.com.br" crossorigin />
+    <link rel="dns-prefetch" href="https://www.guiaponto.com.br" />
+    <link rel="icon" type="image/png" href="/assets/aistudio/image_a0e24c9f.png" />
+    <link rel="shortcut icon" type="image/png" href="/assets/aistudio/image_a0e24c9f.png" />
+    <link rel="apple-touch-icon" href="/assets/aistudio/image_a0e24c9f.png" />
+    <link
+      rel="preload"
+      as="image"
+      href="/assets/aistudio/LOGO_Guiaponto_74ed481f.png"
+      fetchpriority="high"
+    />
+    <link rel="preconnect" href="https://images.unsplash.com" crossorigin />
+    <link rel="dns-prefetch" href="https://images.unsplash.com" />
+    <link rel="preconnect" href="https://lh3.googleusercontent.com" crossorigin />
+    <link rel="dns-prefetch" href="https://lh3.googleusercontent.com" />
+
+    <!-- OpenGraph Social Cards -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Guiaponto Brasil" />
+    <meta property="og:title" content="Guiaponto Brasil — Busca de Negócios e Vitrine Digital" />
+    <meta property="og:description" content="Encontre negócios na sua cidade ou em todo o Brasil. Cadastre sua empresa grátis, apareça nas buscas do Google e receba clientes no WhatsApp de norte a sul." />
+    <meta property="og:url" content="https://www.guiaponto.com.br/" />
+    <meta property="og:image" content="https://www.guiaponto.com.br/assets/aistudio/LOGO_Guiaponto_74ed481f.png" />
+    <meta property="og:image:alt" content="Guiaponto Brasil — Busca de Negócios" />
+
+    <!-- Twitter / X Cards -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Guiaponto Brasil — Busca de Negócios e Vitrine Digital" />
+    <meta name="twitter:description" content="Encontre negócios na sua cidade ou em todo o Brasil. Cadastre sua empresa grátis, apareça nas buscas do Google e receba clientes no WhatsApp de norte a sul." />
+    <meta name="twitter:image" content="https://www.guiaponto.com.br/assets/aistudio/LOGO_Guiaponto_74ed481f.png" />
+
+    <!-- Structured Data Schema.org (@graph) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://www.guiaponto.com.br/#organization",
+            "name": "Guiaponto Brasil",
+            "url": "https://www.guiaponto.com.br/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://www.guiaponto.com.br/assets/aistudio/LOGO_Guiaponto_74ed481f.png"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "addressCountry": "BR"
+            },
+            "areaServed": {
+              "@type": "Country",
+              "name": "Brasil"
+            },
+            "sameAs": [
+              "https://instagram.com/guiaponto"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://www.guiaponto.com.br/#website",
+            "url": "https://www.guiaponto.com.br/",
+            "name": "Guiaponto Brasil",
+            "inLanguage": "pt-BR",
+            "publisher": {
+              "@id": "https://www.guiaponto.com.br/#organization"
+            },
+            "potentialAction": {
+              "@type": "SearchAction",
+              "target": "https://www.guiaponto.com.br/?busca={search_term_string}",
+              "query-input": "required name=search_term_string"
+            }
+          },
+          {
+            "@type": "WebApplication",
+            "name": "Guiaponto Brasil",
+            "url": "https://www.guiaponto.com.br/",
+            "applicationCategory": "BusinessApplication",
+            "operatingSystem": "Web",
+            "inLanguage": "pt-BR",
+            "description": "Plataforma nacional de vitrine digital, SEO local e captação de clientes via WhatsApp para empresas em todo o Brasil.",
+            "offers": [
+              {
+                "@type": "Offer",
+                "name": "Plano Gratuito",
+                "price": "0.00",
+                "priceCurrency": "BRL"
+              },
+              {
+                "@type": "Offer",
+                "name": "Plano Pro",
+                "price": "297.00",
+                "priceCurrency": "BRL"
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "O cadastro no Guiaponto Brasil é realmente gratuito?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sim! Você pode cadastrar sua empresa gratuitamente de qualquer cidade do Brasil e manter seu perfil no plano gratuito sem nenhuma mensalidade, por tempo indeterminado."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Preciso ter um site para cadastrar minha empresa?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Não. Você pode criar seu perfil comercial completo no Guiaponto mesmo sem possuir um site próprio. Sua página funcionará como sua vitrine digital na internet em todo o país."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Como meus clientes entram em contato comigo?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Seu perfil disponibiliza canais de contato diretos, incluindo o WhatsApp, facilitando a conversação rápida e o fechamento de vendas."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Meu negócio vai aparecer no Google?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "O Guiaponto trabalha com estrutura otimizada para buscas locais em nível nacional. Seu perfil pode ser indexado pelos motores de busca, aumentando suas chances de ser descoberto por novos clientes na sua região."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Posso começar no gratuito e contratar o Pro depois?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sim! Você pode iniciar sua presença digital gratuitamente e migrar para o plano Pro a qualquer momento para ter mais destaque, fotos e relatórios."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "O plano gratuito tem prazo de validade?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Não. O plano gratuito é permanente para que pequenos negócios e autônomos em todo o Brasil sempre tenham acesso à vitrine digital."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
